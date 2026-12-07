@@ -19,7 +19,7 @@ pipeline {
         stage ('package') {
             steps {
                 echo 'packaging sysfoo app'
-                sh 'package -DskipTests'
+                sh 'mvn package -DskipTests'
             }
         }
     }
