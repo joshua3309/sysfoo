@@ -9,21 +9,21 @@ pipeline {
         stage("build") {
             steps {
                 echo 'mv app compiling...'
-                sh 'mv compile'
+                sh 'mvn compile'
             }
         }
 
         stage("test") {
             steps {
                 echo 'test mv application'
-                sh 'mv clean test'
+                sh 'mvn clean test'
             }
         }
 
         stage("package") {
             steps {
                 echo 'packaging maven app...'
-                sh 'mv clean package -DskipTests'
+                sh 'mvn clean package -DskipTests'
             }
         }
     }
