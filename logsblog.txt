@@ -2,3 +2,4 @@ myworkspace
 myteam
 CH01
 CH02
+CH03
