@@ -1,2 +1,4 @@
 myworkspace
 myteam
+CH01
+CH02
