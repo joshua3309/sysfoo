@@ -1,7 +1,7 @@
 
 # Sysfoo Application
 
-A Devops Learning App 
+A Devops Learning App Design for Student Learning Jekin Pipeline.
 
 ## About the Application
 
